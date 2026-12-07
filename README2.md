@@ -117,7 +117,7 @@ If you reference or build upon this work, please cite:
   title        = {Axiomatic Foundations of $\Psi$-Algebra: Dimensional Shifting Over Absorbent Singularities and Recursive Meta-Gateways},
   year         = {2026},
   publisher    = {GitHub / Zenodo},
-  url          = {https://github.com/YOUR_USERNAME/YOUR_REPO_NAME}
+  url          = {[https://github.com/YOUR_USERNAME/YOUR_REPO_NAME](https://github.com/elnagar1/--Algebra/blob/main/README2.md)}
 }
 ```
 
