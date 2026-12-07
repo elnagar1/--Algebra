@@ -126,4 +126,4 @@ If you reference or build upon this work, please cite:
 ## 📜 License & Author
 
 * **Author:** Mohamed Abdelhay — Senior Software QC Engineer & Independent Researcher
-* **License:** This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+* **License:** This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)]([hjjj](https://github.com/elnagar1/--Algebra/blob/main/README2.md)).
